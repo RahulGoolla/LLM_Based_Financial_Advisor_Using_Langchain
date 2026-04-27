@@ -1,0 +1,5 @@
+.env
+rahulvenv/
+__pycache__/
+*.pyc
+.vscode/
