@@ -2,7 +2,7 @@
 
 An intelligent Financial Advisor Chatbot built using **LangChain + OpenAI + Streamlit + Python** that helps users analyze their financial health and receive personalized investment guidance based on their income, expenses, savings, and risk tolerance.
 
-This project simulates an experienced financial advisor focused on the **Indian financial context**, providing practical and actionable financial suggestions.
+This project simulates an experienced financial advisor focused on the ***Indian financial context***, providing practical and actionable financial suggestions.
 
 ---
 
