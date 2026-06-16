@@ -36,7 +36,7 @@ prompt = ChatPromptTemplate.from_messages([
         Investment Timeline: {investment_years} years
         
         Please provide a comprehensive financial health analysis with specific recommendations.""")
-    ]).
+    ])
 
 # Create the chain by combining components
 
